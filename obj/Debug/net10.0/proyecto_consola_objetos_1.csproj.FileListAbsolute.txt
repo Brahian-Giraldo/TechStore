@@ -1,0 +1,28 @@
+/Users/mauriciorivero/Documents/TrabajoActual/SENA_2026/3312822 - NET/Proyectos/proyecto_consola_objetos_1/bin/Debug/net10.0/proyecto_consola_objetos_1
+/Users/mauriciorivero/Documents/TrabajoActual/SENA_2026/3312822 - NET/Proyectos/proyecto_consola_objetos_1/bin/Debug/net10.0/proyecto_consola_objetos_1.deps.json
+/Users/mauriciorivero/Documents/TrabajoActual/SENA_2026/3312822 - NET/Proyectos/proyecto_consola_objetos_1/bin/Debug/net10.0/proyecto_consola_objetos_1.runtimeconfig.json
+/Users/mauriciorivero/Documents/TrabajoActual/SENA_2026/3312822 - NET/Proyectos/proyecto_consola_objetos_1/bin/Debug/net10.0/proyecto_consola_objetos_1.dll
+/Users/mauriciorivero/Documents/TrabajoActual/SENA_2026/3312822 - NET/Proyectos/proyecto_consola_objetos_1/bin/Debug/net10.0/proyecto_consola_objetos_1.pdb
+/Users/mauriciorivero/Documents/TrabajoActual/SENA_2026/3312822 - NET/Proyectos/proyecto_consola_objetos_1/obj/Debug/net10.0/proyecto_consola_objetos_1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mauriciorivero/Documents/TrabajoActual/SENA_2026/3312822 - NET/Proyectos/proyecto_consola_objetos_1/obj/Debug/net10.0/proyecto_consola_objetos_1.AssemblyInfoInputs.cache
+/Users/mauriciorivero/Documents/TrabajoActual/SENA_2026/3312822 - NET/Proyectos/proyecto_consola_objetos_1/obj/Debug/net10.0/proyecto_consola_objetos_1.AssemblyInfo.cs
+/Users/mauriciorivero/Documents/TrabajoActual/SENA_2026/3312822 - NET/Proyectos/proyecto_consola_objetos_1/obj/Debug/net10.0/proyecto_consola_objetos_1.csproj.CoreCompileInputs.cache
+/Users/mauriciorivero/Documents/TrabajoActual/SENA_2026/3312822 - NET/Proyectos/proyecto_consola_objetos_1/obj/Debug/net10.0/proyecto_consola_objetos_1.dll
+/Users/mauriciorivero/Documents/TrabajoActual/SENA_2026/3312822 - NET/Proyectos/proyecto_consola_objetos_1/obj/Debug/net10.0/refint/proyecto_consola_objetos_1.dll
+/Users/mauriciorivero/Documents/TrabajoActual/SENA_2026/3312822 - NET/Proyectos/proyecto_consola_objetos_1/obj/Debug/net10.0/proyecto_consola_objetos_1.pdb
+/Users/mauriciorivero/Documents/TrabajoActual/SENA_2026/3312822 - NET/Proyectos/proyecto_consola_objetos_1/obj/Debug/net10.0/proyecto_consola_objetos_1.genruntimeconfig.cache
+/Users/mauriciorivero/Documents/TrabajoActual/SENA_2026/3312822 - NET/Proyectos/proyecto_consola_objetos_1/obj/Debug/net10.0/ref/proyecto_consola_objetos_1.dll
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\obj\Debug\net10.0\proyecto_consola_objetos_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\obj\Debug\net10.0\proyecto_consola_objetos_1.AssemblyInfoInputs.cache
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\obj\Debug\net10.0\proyecto_consola_objetos_1.AssemblyInfo.cs
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\obj\Debug\net10.0\proyecto_consola_objetos_1.csproj.CoreCompileInputs.cache
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\obj\Debug\net10.0\proyecto_consola_objetos_1.dll
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\obj\Debug\net10.0\refint\proyecto_consola_objetos_1.dll
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\obj\Debug\net10.0\proyecto_consola_objetos_1.pdb
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\bin\Debug\net10.0\proyecto_consola_objetos_1.exe
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\bin\Debug\net10.0\proyecto_consola_objetos_1.deps.json
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\bin\Debug\net10.0\proyecto_consola_objetos_1.runtimeconfig.json
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\bin\Debug\net10.0\proyecto_consola_objetos_1.dll
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\bin\Debug\net10.0\proyecto_consola_objetos_1.pdb
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\obj\Debug\net10.0\proyecto_consola_objetos_1.genruntimeconfig.cache
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\obj\Debug\net10.0\ref\proyecto_consola_objetos_1.dll

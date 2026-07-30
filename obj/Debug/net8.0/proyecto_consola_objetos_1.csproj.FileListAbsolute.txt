@@ -1,0 +1,14 @@
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\bin\Debug\net8.0\proyecto_consola_objetos_1.exe
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\bin\Debug\net8.0\proyecto_consola_objetos_1.deps.json
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\bin\Debug\net8.0\proyecto_consola_objetos_1.runtimeconfig.json
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\bin\Debug\net8.0\proyecto_consola_objetos_1.dll
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\bin\Debug\net8.0\proyecto_consola_objetos_1.pdb
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\obj\Debug\net8.0\proyecto_consola_objetos_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\obj\Debug\net8.0\proyecto_consola_objetos_1.AssemblyInfoInputs.cache
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\obj\Debug\net8.0\proyecto_consola_objetos_1.AssemblyInfo.cs
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\obj\Debug\net8.0\proyecto_consola_objetos_1.csproj.CoreCompileInputs.cache
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\obj\Debug\net8.0\proyecto_consola_objetos_1.dll
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\obj\Debug\net8.0\refint\proyecto_consola_objetos_1.dll
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\obj\Debug\net8.0\proyecto_consola_objetos_1.pdb
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\obj\Debug\net8.0\proyecto_consola_objetos_1.genruntimeconfig.cache
+C:\Users\brahi\Downloads\proyecto_consola_objetos_1-main\proyecto_consola_objetos_1-main\obj\Debug\net8.0\ref\proyecto_consola_objetos_1.dll
