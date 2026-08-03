@@ -1,3 +1,4 @@
+using System.Text.Json;
 namespace ProyectoConsolaObjetos1.Models.Academic
 {
     /// <summary>
@@ -66,6 +67,19 @@ namespace ProyectoConsolaObjetos1.Models.Academic
         public void MostrarInformacion()
         {
             Console.WriteLine($"   - Producto [{_codigo}]: {_nombre} | Precio: {_precio:C} | Stock: {_stock}");
+        }
+
+        public void SaveToJson(string filePath)
+        {
+            if (string.IsNullOrWhiteSpace(filePath))
+                throw new ArgumentException("File path cannot be empty.", nameof(filePath));
+
+            var directory = Path.GetDirectoryName(filePath);
+            if (!string.IsNullOrEmpty(directory))
+                Directory.CreateDirectory(directory);
+
+            var options = new JsonSerializerOptions { WriteIndented = true };
+            File.WriteAllText(filePath, JsonSerializer.Serialize(this, this.GetType(), options));
         }
     }
 }

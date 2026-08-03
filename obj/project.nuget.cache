@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "bF5hKq2eGTs=",
+  "dgSpecHash": "lyJLWtD0Ufc=",
   "success": true,
-  "projectFilePath": "C:\\Users\\brahi\\Downloads\\proyecto_consola_objetos_1-main\\proyecto_consola_objetos_1-main\\proyecto_consola_objetos_1.csproj",
+  "projectFilePath": "C:\\Users\\brahi\\Downloads\\proyecto-techstore-output\\proyecto_consola_objetos_1.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\brahi\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.28\\microsoft.netcore.app.ref.8.0.28.nupkg.sha512",
     "C:\\Users\\brahi\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.28\\microsoft.windowsdesktop.app.ref.8.0.28.nupkg.sha512",

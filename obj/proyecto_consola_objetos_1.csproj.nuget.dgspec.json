@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\brahi\\Downloads\\proyecto_consola_objetos_1-main\\proyecto_consola_objetos_1-main\\proyecto_consola_objetos_1.csproj": {}
+    "C:\\Users\\brahi\\Downloads\\proyecto-techstore-output\\proyecto_consola_objetos_1.csproj": {}
   },
   "projects": {
-    "C:\\Users\\brahi\\Downloads\\proyecto_consola_objetos_1-main\\proyecto_consola_objetos_1-main\\proyecto_consola_objetos_1.csproj": {
+    "C:\\Users\\brahi\\Downloads\\proyecto-techstore-output\\proyecto_consola_objetos_1.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\brahi\\Downloads\\proyecto_consola_objetos_1-main\\proyecto_consola_objetos_1-main\\proyecto_consola_objetos_1.csproj",
+        "projectUniqueName": "C:\\Users\\brahi\\Downloads\\proyecto-techstore-output\\proyecto_consola_objetos_1.csproj",
         "projectName": "proyecto_consola_objetos_1",
-        "projectPath": "C:\\Users\\brahi\\Downloads\\proyecto_consola_objetos_1-main\\proyecto_consola_objetos_1-main\\proyecto_consola_objetos_1.csproj",
+        "projectPath": "C:\\Users\\brahi\\Downloads\\proyecto-techstore-output\\proyecto_consola_objetos_1.csproj",
         "packagesPath": "C:\\Users\\brahi\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\brahi\\Downloads\\proyecto_consola_objetos_1-main\\proyecto_consola_objetos_1-main\\obj\\",
+        "outputPath": "C:\\Users\\brahi\\Downloads\\proyecto-techstore-output\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\brahi\\AppData\\Roaming\\NuGet\\NuGet.Config"

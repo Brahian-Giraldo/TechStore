@@ -1,0 +1,34 @@
+{
+  "CodigoVenta": "VEN-001",
+  "Fecha": "2026-07-30",
+  "MetodoPago": "Tarjeta Cr\u00E9dito",
+  "Producto": {
+    "Codigo": "PROD-001",
+    "Nombre": "Laptop Gamer",
+    "Precio": 4200000,
+    "Stock": 15
+  },
+  "Empleado": {
+    "NumeroEmpleado": "EMP-9901",
+    "Puesto": "Ejecutiva de ventas",
+    "Salario": 2500000,
+    "Codigo": "EMP-001",
+    "Nombre": "Laura G\u00F3mez",
+    "Password": "emp123",
+    "Bloqueado": false
+  },
+  "Clientes": [
+    {
+      "Identificacion": 101,
+      "NombreRazonSocial": "Ana L\u00F3pez S.A.",
+      "Telefono": 300123456,
+      "Correo": "ana@techstore.com",
+      "Direccion": "Calle 10 #20-30",
+      "Estado": true,
+      "Codigo": "CLI-001",
+      "Nombre": "Ana L\u00F3pez",
+      "Password": "pass123",
+      "Bloqueado": false
+    }
+  ]
+}

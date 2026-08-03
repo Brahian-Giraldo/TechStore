@@ -1,3 +1,4 @@
+using System.Text.Json;
 namespace ProyectoConsolaObjetos1.Models.Base
 {
     /// <summary>
@@ -123,6 +124,25 @@ namespace ProyectoConsolaObjetos1.Models.Base
         public virtual string[] ObtenerFuncionesPermitidas()
         {
             return new[] { "IniciarSesion", "EditarCuentaUsuario" };
+        }
+
+          public void MostrarInformacion()
+        {
+            Console.WriteLine($"[USUARIO] Código: {Codigo} | Nombre: {Nombre}");
+        }
+        
+
+         public void SaveToJson(string filePath)
+        {
+            if (string.IsNullOrWhiteSpace(filePath))
+                throw new ArgumentException("File path cannot be empty.", nameof(filePath));
+
+            var directory = Path.GetDirectoryName(filePath);
+            if (!string.IsNullOrEmpty(directory))
+                Directory.CreateDirectory(directory);
+
+            var options = new JsonSerializerOptions { WriteIndented = true };
+            File.WriteAllText(filePath, JsonSerializer.Serialize(this, this.GetType(), options));
         }
     }
 }

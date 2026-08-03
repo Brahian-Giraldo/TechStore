@@ -1,3 +1,4 @@
+using System.Text.Json;
 using ProyectoConsolaObjetos1.Models.Academic;
 
 namespace ProyectoConsolaObjetos1.Models.Details
@@ -51,6 +52,19 @@ namespace ProyectoConsolaObjetos1.Models.Details
         public IReadOnlyList<Producto> ListarProductos()
         {
             return _productos.AsReadOnly();
+        }
+
+        public void SaveToJson(string filePath)
+        {
+            if (string.IsNullOrWhiteSpace(filePath))
+                throw new ArgumentException("File path cannot be empty.", nameof(filePath));
+
+            var directory = Path.GetDirectoryName(filePath);
+            if (!string.IsNullOrEmpty(directory))
+                Directory.CreateDirectory(directory);
+
+            var options = new JsonSerializerOptions { WriteIndented = true };
+            File.WriteAllText(filePath, JsonSerializer.Serialize(this, this.GetType(), options));
         }
     }
 }

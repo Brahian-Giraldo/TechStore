@@ -1,0 +1,12 @@
+{
+  "Identificacion": 101,
+  "NombreRazonSocial": "Ana L\u00F3pez S.A.",
+  "Telefono": 300123456,
+  "Correo": "ana@techstore.com",
+  "Direccion": "Calle 10 #20-30",
+  "Estado": true,
+  "Codigo": "CLI-001",
+  "Nombre": "Ana L\u00F3pez",
+  "Password": "pass123",
+  "Bloqueado": false
+}
